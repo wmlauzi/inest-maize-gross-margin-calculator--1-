@@ -84,7 +84,7 @@ The calculation engine is separated from the React interface and includes unit c
 
 ```bash
 git clone https://github.com/wmlauzi/inest-maize-gross-margin-calculator--1-.git
-cd inest-maize-gross-margin-calculator--
+cd inest-maize-gross-margin-calculator--1-
 npm install
 npm run dev
 ```
